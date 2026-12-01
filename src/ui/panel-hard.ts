@@ -129,19 +129,19 @@ export function panelHard(): HTMLElement {
       el('tr', {}, [
         el('th', { scope: 'col' }, ['Curve']),
         el('th', { scope: 'col' }, ['Subgroup order n']),
-        el('th', { scope: 'col' }, ['Best generic attack ≈ √n']),
+        el('th', { scope: 'col' }, ['Square-root reference √n']),
       ]),
     ]),
     el('tbody', {}, [
       el('tr', {}, [
         el('td', {}, ['toy 𝔽₉₇']),
         el('td', { class: 'mono' }, ['99']),
-        el('td', { class: 'mono' }, ['≈ 10 steps']),
+        el('td', { class: 'mono' }, ['≈ 10 (comparison scale)']),
       ]),
       el('tr', {}, [
         el('td', {}, ['secp256k1']),
         el('td', { class: 'mono' }, ['≈ 2²⁵⁶']),
-        el('td', { class: 'mono' }, ['≈ 2¹²⁸ steps']),
+        el('td', { class: 'mono' }, ['≈ 2¹²⁸ group operations']),
       ]),
     ]),
   ]);
@@ -161,9 +161,11 @@ export function panelHard(): HTMLElement {
         status,
         table,
         el('p', { class: 'note' }, [
-          'Baby-step/giant-step and Pollard’s rho cut brute force from n to about √n — still ',
-          el('b', {}, ['~2¹²⁸']),
-          ' operations on secp256k1, far beyond any computer. Doubling the field size squares the work.',
+          'For a prime-order subgroup of size n, generic discrete-log work scales like √n. ',
+          'The composite-order toy row gives √99 as a comparison scale. For composite orders, the largest prime factor matters. ',
+          'Doubling the subgroup cardinality multiplies √n by √2. Doubling its bit length roughly squares that work. ',
+          el('a', { href: 'https://www.shoup.net/papers/dlbounds1.pdf' }, ['Shoup, §2']),
+          '.',
         ]),
         el('p', { class: 'whatisnt' }, [
           'What this isn’t: an actual discrete-log solver. To brute-force a real (small) instance, see ',

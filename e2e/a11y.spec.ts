@@ -89,6 +89,8 @@ async function runSuite(page: Page): Promise<void> {
   await neutralizeMotion(page);
   await expect(page.locator('h1')).toBeVisible();
   await checkGradientContrast(page, '.scripture-footer');
+  await page.locator('#scalar').getByRole('button', { name: 'Show all' }).click();
+  await expect(page.locator('#scalar .trace-row.cur')).toBeVisible();
   await revealAll(page);
   await scan(page);
 }

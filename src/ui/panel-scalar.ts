@@ -9,6 +9,8 @@ import { renderLattice, type Highlight } from '../render/field-grid';
 import type { FpPoint } from '../math/types';
 import { el, palette } from './dom';
 
+const MAX_SCALAR_DIGITS = 78;
+
 const bitLen = (k: bigint) => (k <= 0n ? 0 : k.toString(2).length);
 const popcount = (k: bigint) => (k <= 0n ? 0 : (k.toString(2).match(/1/g)?.length ?? 0));
 
@@ -30,7 +32,7 @@ export function panelScalar(): HTMLElement {
     type: 'text',
     value: '9',
     'aria-label': 'Scalar k',
-    'aria-describedby': 'scalar-feedback',
+    'aria-describedby': 'scalar-limit scalar-feedback',
     inputmode: 'numeric',
   }) as HTMLInputElement;
 
@@ -48,6 +50,9 @@ export function panelScalar(): HTMLElement {
       'current accumulator highlighted. The same values are reported as text in the result ' +
       'card and the trace below.',
   });
+  const scalarLimit = el('p', { id: 'scalar-limit', class: 'hint' }, [
+    `Enter a non-negative integer of up to ${MAX_SCALAR_DIGITS} decimal digits.`,
+  ]);
   const resultCard = el('div', {
     id: 'scalar-feedback',
     class: 'result-card',
@@ -72,14 +77,17 @@ export function panelScalar(): HTMLElement {
   function recompute() {
     stopPlay();
     const raw = kInput.value.trim();
-    const valid = /^\d+$/.test(raw);
+    const tooLong = raw.length > MAX_SCALAR_DIGITS;
+    const valid = !tooLong && /^\d+$/.test(raw);
     kInput.setAttribute('aria-invalid', String(!valid));
     if (!valid) {
       cursor = 0;
       steps = [];
       warn.hidden = true;
       resultCard.className = 'result-card';
-      resultCard.textContent = 'Enter a non-negative whole number in decimal.';
+      resultCard.textContent = tooLong
+        ? `The scalar can contain at most ${MAX_SCALAR_DIGITS} decimal digits.`
+        : 'Enter a non-negative whole number in decimal.';
       traceBox.replaceChildren();
       bitTape.replaceChildren();
       compare.replaceChildren();
@@ -328,6 +336,7 @@ export function panelScalar(): HTMLElement {
     el('div', { class: 'panel-body' }, [
       el('div', { class: 'canvas-wrap' }, [
         canvas,
+        scalarLimit,
         resultCard,
         bitTape,
         el('div', { class: 'control-row' }, [stepBtn, playBtn, allBtn, resetBtn]),

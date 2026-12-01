@@ -445,6 +445,9 @@ select {
 .trace-row.cur {
   background-color: color-mix(in srgb, var(--accent) 22%, transparent);
 }
+.trace-row.cur .dim {
+  color: var(--text);
+}
 .warn {
   display: flex;
   gap: 0.5rem;

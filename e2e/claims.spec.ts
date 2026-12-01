@@ -379,8 +379,20 @@ test.describe('panel 2 — addition over a distinct finite-field group', () => {
     await expect(fpReadout(page)).not.toContainText('Pick points P and Q');
     await expect(fpReadout(page).locator('.mono').first()).toHaveText(`P + O = ${chosenP}`);
     await expect(fpReadout(page)).toContainText(
-      'O is the identity: adding it returns P unchanged.',
+      'O is the identity: adding it returns the other point unchanged.',
     );
+  });
+
+  test('O can be selected first, and O plus O is distinct from an unselected Q', async ({
+    page,
+  }) => {
+    await openFp(page);
+    await fpSel(page, 'P').selectOption({ label: 'O (∞)' });
+    await expect(fpReadout(page)).toContainText('Pick points P and Q');
+    await fpSel(page, 'Q').selectOption({ label: '(5, 1)' });
+    await expect(fpReadout(page)).toContainText('O + Q = (5, 1)');
+    await fpSel(page, 'Q').selectOption({ label: 'O (∞)' });
+    await expect(fpReadout(page)).toContainText('O + O = O (∞)');
   });
 
   // Regression: the "Q was chosen" flag used to leak across a curve change, so
@@ -782,19 +794,21 @@ test.describe('panel 4 — why you cannot go backwards', () => {
     expect(tried).toBeLessThan(99);
   });
 
-  test('the scale table is self-consistent: the generic attack really is about √n', async ({
+  test('the scale table distinguishes the toy square-root reference from the prime-order comparison', async ({
     page,
   }) => {
     await page.goto('.');
     await ready(page);
+    await expect(page.locator('#hard table.cmp thead')).toContainText('Square-root reference √n');
+    await expect(page.locator('#hard .note')).toContainText('multiplies √n by √2');
     const rows = page.locator('#hard table.cmp tbody tr');
     await expect(rows).toHaveCount(2);
 
     const toy = await rows.nth(0).locator('td').allInnerTexts();
     expect(toy[0]).toContain('𝔽₉₇');
     const n = Number(toy[1]);
-    const attack = Number(/(\d+)/.exec(toy[2])![1]);
-    expect(attack).toBe(Math.round(Math.sqrt(n))); // ≈ √n, as the header promises
+    const reference = Number(/(\d+)/.exec(toy[2])![1]);
+    expect(reference).toBe(Math.round(Math.sqrt(n))); // ≈ √n, as the header promises
     // …and n is the order the walk actually searches over.
     await expect(ecdlpStatus(page)).not.toContainText('Tried');
     await page.locator('#hard button', { hasText: 'Step' }).click();
@@ -830,4 +844,25 @@ test('a mistyped scalar never produces the point for a different number', async 
   await field.fill('0');
   await expect(card).toContainText('0 · G =');
   await expect(card).toContainText('O (∞)');
+});
+
+test('oversized scalars retire the trace without truncating the learner’s input', async ({
+  page,
+}) => {
+  await page.goto('.');
+  await ready(page);
+  const field = kInput(page);
+  const card = page.locator('#scalar .result-card');
+  const show = page.locator('#scalar').getByRole('button', { name: 'Show all' });
+  await expect(field).toHaveAccessibleDescription(/78 decimal digits/);
+  await field.fill('0'.repeat(77) + '3');
+  await show.click();
+  await expect(card).toContainText('(10, 6)');
+  const tooLong = '0'.repeat(78) + '3';
+  await field.fill(tooLong);
+  await expect(field).toHaveValue(tooLong);
+  await expect(field).toHaveAttribute('aria-invalid', 'true');
+  await expect(card).toContainText('78 decimal digits');
+  await expect(show).toBeDisabled();
+  await expect(page.locator('#scalar .trace-row')).toHaveCount(0);
 });

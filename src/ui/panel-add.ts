@@ -205,14 +205,14 @@ export function panelAdd(): HTMLElement {
     const ip = indexOfPoint(fpP);
     const iq = indexOfPoint(fpQ);
     if (ip >= 0) fpSelP.value = String(ip);
-    if (iq >= 0) fpSelQ.value = String(iq);
+    fpSelQ.selectedIndex = fpQChosen ? iq : -1;
   }
 
   function drawFp() {
     const plottable = FP_LIST[fpIdx].plottable;
     if (plottable) {
       if (!grid) return;
-      const c = fpConstruction(fpCurve, fpP, fpQ);
+      const c = fpConstruction(fpCurve, fpP, fpQ, fpQChosen);
       grid.draw({ p: fpP, q: fpQ, sum: c.sum, thirdIntersection: c.third });
       fpReadout.replaceChildren(renderFpReadout(fpCurve, fpP, fpQ, fpQChosen));
     } else {
@@ -450,12 +450,14 @@ export function panelAdd(): HTMLElement {
       drawFp();
     }),
     chip('P + (−P) = O', () => {
-      if (fpP) fpQ = fpNegate(fpCurve, fpP);
+      fpQ = fpNegate(fpCurve, fpP);
+      fpQChosen = true;
       syncFpSelects();
       drawFp();
     }),
     chip('Doubling (P = Q)', () => {
       fpQ = fpP;
+      fpQChosen = true;
       syncFpSelects();
       drawFp();
     }),
@@ -591,30 +593,39 @@ export function panelAdd(): HTMLElement {
 
 // ── Finite-field construction + readouts ──────────────────────────────────────
 
-function fpConstruction(curve: FpCurve, P: FpPoint, Q: FpPoint): { sum: FpPoint; third: FpPoint } {
-  if (!P || !Q) return { sum: null, third: null };
+function fpConstruction(
+  curve: FpCurve,
+  P: FpPoint,
+  Q: FpPoint,
+  qChosen: boolean,
+): { sum: FpPoint; third: FpPoint } {
+  if (!qChosen) return { sum: null, third: null };
   const sum = fpAdd(curve, P, Q);
+  if (!P || !Q) return { sum, third: null };
   const third = sum ? { x: sum.x, y: mod(-sum.y, curve.p) } : null;
   return { sum, third };
 }
 
-function renderFpReadout(curve: FpCurve, P: FpPoint, Q: FpPoint, qChosen = false): HTMLElement {
+function renderFpReadout(curve: FpCurve, P: FpPoint, Q: FpPoint, qChosen: boolean): HTMLElement {
   // null means two different things for Q: nobody has picked one yet, or the
   // learner deliberately chose O for the P + O = P identity example. Only the
   // first should prompt — treating both as "unpicked" swallowed the identity
   // verdict this panel advertises.
-  if (!P || (!Q && !qChosen)) {
+  if (!qChosen) {
     return el('div', { class: 'readout-inner' }, [
       el('p', { class: 'muted' }, ['Pick points P and Q on the lattice.']),
     ]);
   }
-  if (!Q) {
-    // P + O = P, computed rather than asserted.
-    const sum = fpAdd(curve, P, null);
-    const str = (pt: FpPoint) => (pt ? `(${pt.x}, ${pt.y})` : 'O (∞)');
+  if (!P || !Q) {
+    const sum = fpAdd(curve, P, Q);
+    const left = P ? 'P' : 'O';
+    const right = Q ? 'Q' : 'O';
+    const result = sum ? `(${sum.x}, ${sum.y})` : 'O (∞)';
     return el('div', { class: 'readout-inner' }, [
-      el('p', { class: 'mono' }, [`P + O = ${str(sum)}`]),
-      el('p', { class: 'muted' }, ['O is the identity: adding it returns P unchanged.']),
+      el('p', { class: 'mono' }, [`${left} + ${right} = ${result}`]),
+      el('p', { class: 'muted' }, [
+        'O is the identity: adding it returns the other point unchanged.',
+      ]),
     ]);
   }
   if (!isOnCurve(curve, P)) {
