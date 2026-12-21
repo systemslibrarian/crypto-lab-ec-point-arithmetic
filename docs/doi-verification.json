@@ -1,0 +1,35 @@
+{
+  "checkedUtc": "2026-12-21",
+  "scope": "Bibliographic metadata and edition checks for two already-cited sources only. No assessment of hardness, attack research or new scientific reading credit; mathematical code and rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved",
+      "doi": "10.1007/978-3-662-69007-9",
+      "title": "Understanding Cryptography",
+      "subtitle": "From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms",
+      "authors": ["Christof Paar", "Jan Pelzl", "Tim Güneysu"],
+      "year": 2024,
+      "edition": 2,
+      "officialNumberOfPages": "XXI, 543",
+      "publisher": "Springer Berlin Heidelberg",
+      "officialSource": "https://link.springer.com/book/10.1007/978-3-662-69007-9",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-662-69007-9",
+      "editionNote": "Second edition and page count follow the official publisher landing page. Crossref confirms the DOI, title, subtitle, authors and 2024 year; its edition-number field is absent."
+    }
+  ],
+  "otherReferences": [
+    {
+      "identifier": "SEC 1 version 2.0",
+      "title": "Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography",
+      "authors": ["Certicom Research"],
+      "date": "2009-05-21",
+      "doi": null,
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved",
+      "officialSource": "https://www.secg.org/sec1-v2.pdf",
+      "noDoiReason": "The official specification title page supplies no DOI.",
+      "editionNote": "The official PDF title page states Version 2.0, 21 May 2009; the browser extraction labels it version 1.9, so the visible citation follows the title page."
+    }
+  ]
+}

@@ -51,3 +51,14 @@ The toy groups and the real-plane construction are for learning. The difficulty 
 ---
 
 _"Whether you eat or drink, or whatever you do, do all to the glory of God." — 1 Corinthians 10:31_
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Finite-field curve specification.** Certicom Research. Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography. Version 2.0, 21 May 2009. [Official specification (no DOI supplied)](https://www.secg.org/sec1-v2.pdf). Existing source for the finite-field group definitions and public-key representation; see sections 2.2.1 and 3.2.1.
+- **Textbook already cited by the lab.** Christof Paar, Jan Pelzl, Tim Güneysu. Understanding Cryptography: From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms. Second edition, Springer Berlin Heidelberg, 2024. [doi:10.1007/978-3-662-69007-9](https://doi.org/10.1007/978-3-662-69007-9). This DOI identifies the 2024 second-edition eBook. Chapter 9 is the lab’s existing reference for elliptic-curve notation and geometric intuition.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list are generated from `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) covers bibliographic metadata and editions. The existing mathematical explanations and calculations are unchanged.

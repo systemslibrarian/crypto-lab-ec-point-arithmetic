@@ -1,0 +1,21 @@
+[
+  {
+    "label": "Finite-field curve specification",
+    "citation": "Certicom Research. Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography. Version 2.0, 21 May 2009.",
+    "doi": null,
+    "officialSource": "https://www.secg.org/sec1-v2.pdf",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "noDoiReason": "The official specification title page supplies no DOI.",
+    "linkLabel": "Official specification (no DOI supplied)",
+    "note": "Existing source for the finite-field group definitions and public-key representation; see sections 2.2.1 and 3.2.1."
+  },
+  {
+    "label": "Textbook already cited by the lab",
+    "citation": "Christof Paar, Jan Pelzl, Tim Güneysu. Understanding Cryptography: From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms. Second edition, Springer Berlin Heidelberg, 2024.",
+    "doi": "10.1007/978-3-662-69007-9",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "note": "This DOI identifies the 2024 second-edition eBook. Chapter 9 is the lab’s existing reference for elliptic-curve notation and geometric intuition."
+  }
+]
