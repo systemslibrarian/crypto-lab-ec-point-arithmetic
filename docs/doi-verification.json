@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21",
+  "checkedUtc": "2026-12-22T04:06:57.020949+00:00",
   "scope": "Bibliographic metadata and edition checks for two already-cited sources only. No assessment of hardness, attack research or new scientific reading credit; mathematical code and rollout acceptance states unchanged.",
   "records": [
     {
@@ -8,7 +8,11 @@
       "doi": "10.1007/978-3-662-69007-9",
       "title": "Understanding Cryptography",
       "subtitle": "From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms",
-      "authors": ["Christof Paar", "Jan Pelzl", "Tim Güneysu"],
+      "authors": [
+        "Christof Paar",
+        "Jan Pelzl",
+        "Tim Güneysu"
+      ],
       "year": 2024,
       "edition": 2,
       "officialNumberOfPages": "XXI, 543",
@@ -16,13 +20,100 @@
       "officialSource": "https://link.springer.com/book/10.1007/978-3-662-69007-9",
       "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-662-69007-9",
       "editionNote": "Second edition and page count follow the official publisher landing page. Crossref confirms the DOI, title, subtitle, authors and 2024 year; its edition-number field is absent."
+    },
+    {
+      "doi": "10.6028/NIST.SP.800-186",
+      "title": "Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters",
+      "authors": [
+        "Lily Chen",
+        "Dustin Moody",
+        "Andrew Regenscheid",
+        "Angela Robinson",
+        "Karen Randall"
+      ],
+      "editors": [],
+      "year": 2023,
+      "publisher": "National Institute of Standards and Technology",
+      "citation": "Lily Chen, Dustin Moody, Andrew Regenscheid, Angela Robinson, Karen Randall. Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters. NIST SP 800-186, 2023.",
+      "officialSource": "https://csrc.nist.gov/pubs/sp/800/186/final",
+      "catalogId": "CL18993",
+      "checkedUtc": "2026-12-22T04:06:57.019268+00:00",
+      "crossrefDoi": "10.6028/nist.sp.800-186",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.SP.800-186",
+      "errataSource": "https://csrc.nist.gov/pubs/sp/800/186/final",
+      "catalogRowAtCheck": 44026,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22; published edition identity only."
+    },
+    {
+      "doi": "10.1007/3-540-39799-X_31",
+      "title": "Use of Elliptic Curves in Cryptography",
+      "authors": [
+        "Victor S. Miller"
+      ],
+      "editors": [],
+      "year": 1986,
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Victor S. Miller. Use of Elliptic Curves in Cryptography. CRYPTO ’85, LNCS 218, pp. 417–426, 1986.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/3-540-39799-X_31",
+      "catalogId": "CL10134",
+      "checkedUtc": "2026-12-22T04:06:57.019846+00:00",
+      "crossrefDoi": "10.1007/3-540-39799-x_31",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/3-540-39799-X_31",
+      "primaryMetadataSource": "https://link.springer.com/chapter/10.1007/3-540-39799-X_31",
+      "editionNote": "CRYPTO 1985 proceedings published in 1986, following the publisher citation and copyright. Crossref omits the issued year; the 2000 online archive date is not used as the original publication year.",
+      "catalogRowAtCheck": 28406,
+      "catalogIdentityStatus": "Exact catalog title and DOI matched. Reading uses the 1986 proceedings publication of the CRYPTO 1985 contribution, not its later online archive date."
+    },
+    {
+      "doi": "10.1007/978-3-662-49890-3_16",
+      "title": "Complete Addition Formulas for Prime Order Elliptic Curves",
+      "authors": [
+        "Joost Renes",
+        "Craig Costello",
+        "Lejla Batina"
+      ],
+      "editors": [],
+      "year": 2016,
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Joost Renes, Craig Costello, Lejla Batina. Complete Addition Formulas for Prime Order Elliptic Curves. EUROCRYPT 2016, LNCS 9665, pp. 403–428, 2016.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-662-49890-3_16",
+      "catalogId": "CL572",
+      "checkedUtc": "2026-12-22T04:06:57.020576+00:00",
+      "crossrefDoi": "10.1007/978-3-662-49890-3_16",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-662-49890-3_16",
+      "editionNote": "Published 2016 chapter corresponding to catalog ePrint 2015/1060; no file equivalence asserted.",
+      "catalogRowAtCheck": 694,
+      "catalogIdentityStatus": "Catalog CL572 identifies the 2015 ePrint 2015/1060 without a DOI. Exact title and authors match the EUROCRYPT 2016 published chapter selected here. Publication identity only; no saved-preprint or publisher PDF equivalence asserted."
+    },
+    {
+      "doi": "10.1007/978-3-540-76900-2_3",
+      "title": "Faster Addition and Doubling on Elliptic Curves",
+      "authors": [
+        "Daniel J. Bernstein",
+        "Tanja Lange"
+      ],
+      "editors": [],
+      "year": 2007,
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Daniel J. Bernstein, Tanja Lange. Faster Addition and Doubling on Elliptic Curves. ASIACRYPT 2007, LNCS 4833, pp. 29–50, 2007.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-540-76900-2_3",
+      "catalogId": "EP2007-0286",
+      "checkedUtc": "2026-12-22T04:06:57.020921+00:00",
+      "crossrefDoi": "10.1007/978-3-540-76900-2_3",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-540-76900-2_3",
+      "primaryMetadataSource": "https://link.springer.com/chapter/10.1007/978-3-540-76900-2_3",
+      "editionNote": "Uses the publisher citation year 2007; Crossref issued date is null.",
+      "catalogRowAtCheck": 12493,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22; published edition identity only."
     }
   ],
   "otherReferences": [
     {
       "identifier": "SEC 1 version 2.0",
       "title": "Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography",
-      "authors": ["Certicom Research"],
+      "authors": [
+        "Certicom Research"
+      ],
       "date": "2009-05-21",
       "doi": null,
       "catalogId": null,
@@ -31,5 +122,44 @@
       "noDoiReason": "The official specification title page supplies no DOI.",
       "editionNote": "The official PDF title page states Version 2.0, 21 May 2009; the browser extraction labels it version 1.9, so the visible citation follows the title page."
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T04:06:57.020946+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.6028/NIST.SP.800-186",
+        "catalogId": "CL18993",
+        "catalogRowAtCheck": 44026,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22; published edition identity only.",
+        "selectionReason": "Authoritative domain-parameter and subgroup terminology for the finite-field curve setting. This is a standards comparison; it does not approve the toy curve presets or certify the teaching implementation."
+      },
+      {
+        "doi": "10.1007/3-540-39799-X_31",
+        "catalogId": "CL10134",
+        "catalogRowAtCheck": 28406,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact catalog title and DOI matched. Reading uses the 1986 proceedings publication of the CRYPTO 1985 contribution, not its later online archive date.",
+        "selectionReason": "Miller’s original construction paper explains why elliptic-curve group operations support public-key protocols. It supplies historical context for the displayed point operations, rather than a specification of the teaching app."
+      },
+      {
+        "doi": "10.1007/978-3-662-49890-3_16",
+        "catalogId": "CL572",
+        "catalogRowAtCheck": 694,
+        "catalogReviewStatusAtCheck": "Read",
+        "identityStatus": "Catalog CL572 identifies the 2015 ePrint 2015/1060 without a DOI. Exact title and authors match the EUROCRYPT 2016 published chapter selected here. Publication identity only; no saved-preprint or publisher PDF equivalence asserted.",
+        "selectionReason": "Primary secure-implementation reading on complete addition for prime-order short-Weierstrass curves in characteristic other than 2 or 3. Compare its restrictions with the lab’s exceptional affine cases; the visualizer does not implement these complete projective formulas."
+      },
+      {
+        "doi": "10.1007/978-3-540-76900-2_3",
+        "catalogId": "EP2007-0286",
+        "catalogRowAtCheck": 12493,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22; published edition identity only.",
+        "selectionReason": "Primary implementation comparison of curve forms and coordinate choices, centered on Edwards arithmetic. The lab visualizes short-Weierstrass affine formulas; the Edwards formulas in this reading are a separate implementation design."
+      }
+    ]
+  },
+  "enrichmentScope": "Catalog readings on established elliptic-curve construction lineage, domain parameters and secure arithmetic implementation. Bibliography only; no new mathematical algorithms, hardness assessment or attack research. Existing acceptance and policy records retained."
 }
