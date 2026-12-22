@@ -8,11 +8,7 @@
       "doi": "10.1007/978-3-662-69007-9",
       "title": "Understanding Cryptography",
       "subtitle": "From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms",
-      "authors": [
-        "Christof Paar",
-        "Jan Pelzl",
-        "Tim Güneysu"
-      ],
+      "authors": ["Christof Paar", "Jan Pelzl", "Tim Güneysu"],
       "year": 2024,
       "edition": 2,
       "officialNumberOfPages": "XXI, 543",
@@ -47,9 +43,7 @@
     {
       "doi": "10.1007/3-540-39799-X_31",
       "title": "Use of Elliptic Curves in Cryptography",
-      "authors": [
-        "Victor S. Miller"
-      ],
+      "authors": ["Victor S. Miller"],
       "editors": [],
       "year": 1986,
       "publisher": "Springer Berlin Heidelberg",
@@ -67,11 +61,7 @@
     {
       "doi": "10.1007/978-3-662-49890-3_16",
       "title": "Complete Addition Formulas for Prime Order Elliptic Curves",
-      "authors": [
-        "Joost Renes",
-        "Craig Costello",
-        "Lejla Batina"
-      ],
+      "authors": ["Joost Renes", "Craig Costello", "Lejla Batina"],
       "editors": [],
       "year": 2016,
       "publisher": "Springer Berlin Heidelberg",
@@ -88,10 +78,7 @@
     {
       "doi": "10.1007/978-3-540-76900-2_3",
       "title": "Faster Addition and Doubling on Elliptic Curves",
-      "authors": [
-        "Daniel J. Bernstein",
-        "Tanja Lange"
-      ],
+      "authors": ["Daniel J. Bernstein", "Tanja Lange"],
       "editors": [],
       "year": 2007,
       "publisher": "Springer Berlin Heidelberg",
@@ -111,9 +98,7 @@
     {
       "identifier": "SEC 1 version 2.0",
       "title": "Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography",
-      "authors": [
-        "Certicom Research"
-      ],
+      "authors": ["Certicom Research"],
       "date": "2009-05-21",
       "doi": null,
       "catalogId": null,
