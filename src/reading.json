@@ -40,7 +40,7 @@
     "doi": "10.1090/S0025-5718-1978-0491431-9",
     "catalogId": "CL18614",
     "checkedUtc": "2026-12-23",
-    "note": "Introduces a discrete-log method that needs no stored tables and about √p operations, and a kangaroo method for a logarithm known to lie in an interval. Panel 4’s walk tries the multiples of G one at a time; the √n column of its table is the scale of this kind of search."
+    "note": "Introduces a method for discrete logarithms modulo a prime p that needs no stored tables and apparently about √p operations, and a kangaroo method for a logarithm known to lie in an interval. Panel 4’s walk tries the multiples of G one at a time; the √n column of its table is the scale of this kind of search."
   },
   {
     "label": "Pohlig–Hellman attack on smooth group orders",
@@ -64,7 +64,7 @@
     "doi": "10.1007/3-540-48059-5_25",
     "catalogId": "CL14490",
     "checkedUtc": "2026-12-23",
-    "note": "Studies how power measurements of an elliptic-curve scalar multiplication can reveal the scalar, and gives countermeasures, among them a double-and-add-always method. Panel 3’s double-and-add adds only on the 1 bits of k, and this teaching code is deliberately variable-time."
+    "note": "Studies how power measurements of an elliptic-curve scalar multiplication can reveal the secret scalar, and gives countermeasures. Panel 3’s double-and-add adds only on the 1 bits of k, so its sequence of doublings and additions follows the bits of the scalar; this teaching code is deliberately variable-time."
   },
   {
     "label": "Complete addition for secure implementations",

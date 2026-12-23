@@ -143,7 +143,7 @@
       "catalogId": "CL14490",
       "checkedUtc": "2026-12-23",
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48059-5_25",
-      "catalogIdentityStatus": "Title matches the Master Catalog row CL14490 and the OpenAlex record on 2026-12-23; the catalog row has no year or authors, so the year 1999 and the author come from OpenAlex. OpenAlex has no abstract."
+      "catalogIdentityStatus": "Title matches the Master Catalog row CL14490 and the OpenAlex record on 2026-12-23; the catalog row has no year or authors, so the year 1999 and the author come from OpenAlex. OpenAlex has no abstract; the note stays at the title and the OpenAlex keywords (differential power analysis, private key recovery, countermeasures)."
     }
   ],
   "otherReferences": [
