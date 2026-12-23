@@ -35,6 +35,38 @@
     "note": "Miller’s original construction paper explains why elliptic-curve group operations support public-key protocols. It supplies historical context for the displayed point operations, rather than a specification of the teaching app."
   },
   {
+    "label": "Pollard rho: square-root discrete-log search",
+    "citation": "John M. Pollard. Monte Carlo Methods for Index Computation (mod p). Mathematics of Computation 32(143), pp. 918–924, 1978.",
+    "doi": "10.1090/S0025-5718-1978-0491431-9",
+    "catalogId": "CL18614",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces a discrete-log method that needs no stored tables and about √p operations, and a kangaroo method for a logarithm known to lie in an interval. Panel 4’s walk tries the multiples of G one at a time; the √n column of its table is the scale of this kind of search."
+  },
+  {
+    "label": "Pohlig–Hellman attack on smooth group orders",
+    "citation": "Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), pp. 106–110, 1978.",
+    "doi": "10.1109/TIT.1978.1055817",
+    "catalogId": "CL18653",
+    "checkedUtc": "2026-12-23",
+    "note": "Computes logarithms in GF(p) in about log² p operations when p − 1 has only small prime factors, and concludes that such groups must be avoided: the reason Panel 4 says that, for a composite order like the toy curve’s 99, the largest prime factor matters."
+  },
+  {
+    "label": "Square-root lower bound for generic attacks",
+    "citation": "Victor Shoup. Lower Bounds for Discrete Logarithms and Related Problems. EUROCRYPT ’97, LNCS 1233, pp. 256–266, 1997.",
+    "doi": "10.1007/3-540-69053-0_18",
+    "catalogId": "CL16293",
+    "checkedUtc": "2026-12-23",
+    "note": "Proves lower bounds for generic discrete-log algorithms, which use only the group operations. Panel 4 cites its section 2 for the √n scale of generic work in a prime-order subgroup, behind the table’s estimate of about 2¹²⁸ group operations for secp256k1."
+  },
+  {
+    "label": "Power analysis of scalar multiplication",
+    "citation": "Jean-Sébastien Coron. Resistance against Differential Power Analysis for Elliptic Curve Cryptosystems. CHES ’99, LNCS 1717, pp. 292–302, 1999.",
+    "doi": "10.1007/3-540-48059-5_25",
+    "catalogId": "CL14490",
+    "checkedUtc": "2026-12-23",
+    "note": "Studies how power measurements of an elliptic-curve scalar multiplication can reveal the scalar, and gives countermeasures, among them a double-and-add-always method. Panel 3’s double-and-add adds only on the 1 bits of k, and this teaching code is deliberately variable-time."
+  },
+  {
     "label": "Complete addition for secure implementations",
     "citation": "Joost Renes, Craig Costello, Lejla Batina. Complete Addition Formulas for Prime Order Elliptic Curves. EUROCRYPT 2016, LNCS 9665, pp. 403–428, 2016.",
     "doi": "10.1007/978-3-662-49890-3_16",

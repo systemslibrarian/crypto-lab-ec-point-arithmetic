@@ -227,95 +227,51 @@
       })();
     </script>
     <div id="app"></div>
+    <!-- The end of the page: Further reading and Related demos, written by scripts/reading-sync.mjs
+         (npm run reading:write), then the verse. Prettier leaves this block as written, so
+         npm run reading:check and the format check agree. -->
+    <!-- prettier-ignore -->
+    <div class="page-end">
     <!-- BEGIN GENERATED FURTHER READING -->
 
-    <section id="further-reading" aria-labelledby="further-reading-title">
-      <h2 id="further-reading-title">Further reading</h2>
-      <p>Bibliographic details for the two sources already cited by this lab.</p>
-      <ul role="list">
-        <li role="listitem">
-          <strong>Finite-field curve specification.</strong> Certicom Research. Standards for
-          Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography. Version 2.0, 21 May 2009.
-          <a href="https://www.secg.org/sec1-v2.pdf" target="_blank" rel="noopener noreferrer"
-            >Official specification (no DOI supplied)</a
-          >. Existing source for the finite-field group definitions and public-key representation;
-          see sections 2.2.1 and 3.2.1.
-        </li>
-        <li role="listitem">
-          <strong>Textbook already cited by the lab.</strong> Christof Paar, Jan Pelzl, Tim Güneysu.
-          Understanding Cryptography: From Established Symmetric and Asymmetric Ciphers to
-          Post-Quantum Algorithms. Second edition, Springer Berlin Heidelberg, 2024.
-          <a
-            href="https://doi.org/10.1007/978-3-662-69007-9"
-            target="_blank"
-            rel="noopener noreferrer"
-            >doi:10.1007/978-3-662-69007-9</a
-          >. This DOI identifies the 2024 second-edition eBook. Chapter 9 is the lab’s existing
-          reference for elliptic-curve notation and geometric intuition.
-        </li>
-        <li role="listitem">
-          <strong>P-256 domain parameters.</strong> Lily Chen, Dustin Moody, Andrew Regenscheid,
-          Angela Robinson, Karen Randall. Recommendations for Discrete Logarithm-based Cryptography:
-          Elliptic Curve Domain Parameters. NIST SP 800-186, 2023.
-          <a
-            href="https://doi.org/10.6028/NIST.SP.800-186"
-            target="_blank"
-            rel="noopener noreferrer"
-            >doi:10.6028/NIST.SP.800-186</a
-          >. Authoritative domain-parameter and subgroup terminology for the finite-field curve
-          setting. This is a standards comparison; it does not approve the toy curve presets or
-          certify the teaching implementation.
-        </li>
-        <li role="listitem">
-          <strong>Original elliptic-curve key-agreement proposal.</strong> Victor S. Miller. Use of
-          Elliptic Curves in Cryptography. CRYPTO ’85, LNCS 218, pp. 417–426, 1986.
-          <a
-            href="https://doi.org/10.1007/3-540-39799-X_31"
-            target="_blank"
-            rel="noopener noreferrer"
-            >doi:10.1007/3-540-39799-X_31</a
-          >. Miller’s original construction paper explains why elliptic-curve group operations
-          support public-key protocols. It supplies historical context for the displayed point
-          operations, rather than a specification of the teaching app.
-        </li>
-        <li role="listitem">
-          <strong>Complete addition for secure implementations.</strong> Joost Renes, Craig
-          Costello, Lejla Batina. Complete Addition Formulas for Prime Order Elliptic Curves.
-          EUROCRYPT 2016, LNCS 9665, pp. 403–428, 2016.
-          <a
-            href="https://doi.org/10.1007/978-3-662-49890-3_16"
-            target="_blank"
-            rel="noopener noreferrer"
-            >doi:10.1007/978-3-662-49890-3_16</a
-          >. Primary secure-implementation reading on complete addition for prime-order
-          short-Weierstrass curves in characteristic other than 2 or 3. Compare its restrictions
-          with the lab’s exceptional affine cases; the visualizer does not implement these complete
-          projective formulas.
-        </li>
-        <li role="listitem">
-          <strong>Curve forms and implementation coordinates.</strong> Daniel J. Bernstein, Tanja
-          Lange. Faster Addition and Doubling on Elliptic Curves. ASIACRYPT 2007, LNCS 4833, pp.
-          29–50, 2007.
-          <a
-            href="https://doi.org/10.1007/978-3-540-76900-2_3"
-            target="_blank"
-            rel="noopener noreferrer"
-            >doi:10.1007/978-3-540-76900-2_3</a
-          >. Primary implementation comparison of curve forms and coordinate choices, centered on
-          Edwards arithmetic. The lab visualizes short-Weierstrass affine formulas; the Edwards
-          formulas in this reading are a separate implementation design.
-        </li>
-      </ul>
-    </section>
+<section id="further-reading" aria-labelledby="further-reading-title">
+    <h2 id="further-reading-title">Further reading</h2>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
+      <li><strong>Finite-field curve specification.</strong> Certicom Research. Standards for Efficient Cryptography 1 (SEC 1): Elliptic Curve Cryptography. Version 2.0, 21 May 2009. <a href="https://www.secg.org/sec1-v2.pdf" target="_blank" rel="noopener noreferrer">Official specification (no DOI supplied)</a>. Existing source for the finite-field group definitions and public-key representation; see sections 2.2.1 and 3.2.1.</li>
+      <li><strong>Textbook already cited by the lab.</strong> Christof Paar, Jan Pelzl, Tim Güneysu. Understanding Cryptography: From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms. Second edition, Springer Berlin Heidelberg, 2024. <a href="https://doi.org/10.1007/978-3-662-69007-9" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-662-69007-9</a>. This DOI identifies the 2024 second-edition eBook. Chapter 9 is the lab’s existing reference for elliptic-curve notation and geometric intuition.</li>
+      <li><strong>P-256 domain parameters.</strong> Lily Chen, Dustin Moody, Andrew Regenscheid, Angela Robinson, Karen Randall. Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters. NIST SP 800-186, 2023. <a href="https://doi.org/10.6028/NIST.SP.800-186" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.SP.800-186</a>. Authoritative domain-parameter and subgroup terminology for the finite-field curve setting. This is a standards comparison; it does not approve the toy curve presets or certify the teaching implementation.</li>
+      <li><strong>Original elliptic-curve key-agreement proposal.</strong> Victor S. Miller. Use of Elliptic Curves in Cryptography. CRYPTO ’85, LNCS 218, pp. 417–426, 1986. <a href="https://doi.org/10.1007/3-540-39799-X_31" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-39799-X_31</a>. Miller’s original construction paper explains why elliptic-curve group operations support public-key protocols. It supplies historical context for the displayed point operations, rather than a specification of the teaching app.</li>
+      <li><strong>Pollard rho: square-root discrete-log search.</strong> John M. Pollard. Monte Carlo Methods for Index Computation (mod p). Mathematics of Computation 32(143), pp. 918–924, 1978. <a href="https://doi.org/10.1090/S0025-5718-1978-0491431-9" target="_blank" rel="noopener noreferrer">doi:10.1090/S0025-5718-1978-0491431-9</a>. Introduces a discrete-log method that needs no stored tables and about √p operations, and a kangaroo method for a logarithm known to lie in an interval. Panel 4’s walk tries the multiples of G one at a time; the √n column of its table is the scale of this kind of search.</li>
+      <li><strong>Pohlig–Hellman attack on smooth group orders.</strong> Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), pp. 106–110, 1978. <a href="https://doi.org/10.1109/TIT.1978.1055817" target="_blank" rel="noopener noreferrer">doi:10.1109/TIT.1978.1055817</a>. Computes logarithms in GF(p) in about log² p operations when p − 1 has only small prime factors, and concludes that such groups must be avoided: the reason Panel 4 says that, for a composite order like the toy curve’s 99, the largest prime factor matters.</li>
+      <li><strong>Square-root lower bound for generic attacks.</strong> Victor Shoup. Lower Bounds for Discrete Logarithms and Related Problems. EUROCRYPT ’97, LNCS 1233, pp. 256–266, 1997. <a href="https://doi.org/10.1007/3-540-69053-0_18" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-69053-0_18</a>. Proves lower bounds for generic discrete-log algorithms, which use only the group operations. Panel 4 cites its section 2 for the √n scale of generic work in a prime-order subgroup, behind the table’s estimate of about 2¹²⁸ group operations for secp256k1.</li>
+      <li><strong>Power analysis of scalar multiplication.</strong> Jean-Sébastien Coron. Resistance against Differential Power Analysis for Elliptic Curve Cryptosystems. CHES ’99, LNCS 1717, pp. 292–302, 1999. <a href="https://doi.org/10.1007/3-540-48059-5_25" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-48059-5_25</a>. Studies how power measurements of an elliptic-curve scalar multiplication can reveal the scalar, and gives countermeasures, among them a double-and-add-always method. Panel 3’s double-and-add adds only on the 1 bits of k, and this teaching code is deliberately variable-time.</li>
+      <li><strong>Complete addition for secure implementations.</strong> Joost Renes, Craig Costello, Lejla Batina. Complete Addition Formulas for Prime Order Elliptic Curves. EUROCRYPT 2016, LNCS 9665, pp. 403–428, 2016. <a href="https://doi.org/10.1007/978-3-662-49890-3_16" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-662-49890-3_16</a>. Primary secure-implementation reading on complete addition for prime-order short-Weierstrass curves in characteristic other than 2 or 3. Compare its restrictions with the lab’s exceptional affine cases; the visualizer does not implement these complete projective formulas.</li>
+      <li><strong>Curve forms and implementation coordinates.</strong> Daniel J. Bernstein, Tanja Lange. Faster Addition and Doubling on Elliptic Curves. ASIACRYPT 2007, LNCS 4833, pp. 29–50, 2007. <a href="https://doi.org/10.1007/978-3-540-76900-2_3" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-540-76900-2_3</a>. Primary implementation comparison of curve forms and coordinate choices, centered on Edwards arithmetic. The lab visualizes short-Weierstrass affine formulas; the Edwards formulas in this reading are a separate implementation design.</li>
+    </ul>
+  </section>
 
-    <!-- END GENERATED FURTHER READING -->
+<!-- END GENERATED FURTHER READING -->
+
+    <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-curve-lens/">Curve Lens</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-ecdsa-forge/">ECDSA Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-ed25519-forge/">Ed25519 Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-log-forge/">Log Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-weak-curves/">Weak Curves</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
     <footer class="scripture-footer">
-      <p>
-        So whether you eat or drink or whatever you do, do it all for the glory of God. — 1
-        Corinthians 10:31
-      </p>
+      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
     </footer>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

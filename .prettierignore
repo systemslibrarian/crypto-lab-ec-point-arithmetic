@@ -7,3 +7,4 @@ BUILD-TEMPLATE*.md
 PROMPT-standardize-parts-A-D*.md
 crypto-lab-ec-point-arithmetic-prompt.md
 BUILD-FILLED-ec-point-arithmetic.md
+scripts/reading-sync.mjs

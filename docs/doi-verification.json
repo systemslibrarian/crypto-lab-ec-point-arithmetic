@@ -92,6 +92,58 @@
       "editionNote": "Uses the publisher citation year 2007; Crossref issued date is null.",
       "catalogRowAtCheck": 12493,
       "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22; published edition identity only."
+    },
+    {
+      "doi": "10.1090/S0025-5718-1978-0491431-9",
+      "title": "Monte Carlo Methods for Index Computation (mod p)",
+      "authors": ["John M. Pollard"],
+      "year": 1978,
+      "venue": "Mathematics of Computation 32(143), pp. 918–924",
+      "publisher": "American Mathematical Society",
+      "citation": "John M. Pollard. Monte Carlo Methods for Index Computation (mod p). Mathematics of Computation 32(143), pp. 918–924, 1978.",
+      "catalogId": "CL18614",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1090/S0025-5718-1978-0491431-9",
+      "catalogIdentityStatus": "Title, year and first author match the Master Catalog row and the OpenAlex record on 2026-12-23. Note checked against the OpenAlex abstract."
+    },
+    {
+      "doi": "10.1109/TIT.1978.1055817",
+      "title": "An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance",
+      "authors": ["Stephen C. Pohlig", "Martin E. Hellman"],
+      "year": 1978,
+      "venue": "IEEE Transactions on Information Theory 24(1), pp. 106–110",
+      "publisher": "IEEE",
+      "citation": "Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), pp. 106–110, 1978.",
+      "catalogId": "CL18653",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/TIT.1978.1055817",
+      "catalogIdentityStatus": "Title, year and first author match the Master Catalog row and the OpenAlex record on 2026-12-23. Note checked against the OpenAlex abstract."
+    },
+    {
+      "doi": "10.1007/3-540-69053-0_18",
+      "title": "Lower Bounds for Discrete Logarithms and Related Problems",
+      "authors": ["Victor Shoup"],
+      "year": 1997,
+      "venue": "EUROCRYPT ’97, LNCS 1233, pp. 256–266",
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Victor Shoup. Lower Bounds for Discrete Logarithms and Related Problems. EUROCRYPT ’97, LNCS 1233, pp. 256–266, 1997.",
+      "catalogId": "CL16293",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-69053-0_18",
+      "catalogIdentityStatus": "Title, year and first author match the Master Catalog row and the OpenAlex record on 2026-12-23. OpenAlex has no abstract; the note stays at the title and at the page’s own citation of the paper’s section 2 in Panel 4."
+    },
+    {
+      "doi": "10.1007/3-540-48059-5_25",
+      "title": "Resistance against Differential Power Analysis for Elliptic Curve Cryptosystems",
+      "authors": ["Jean-Sébastien Coron"],
+      "year": 1999,
+      "venue": "CHES ’99, LNCS 1717, pp. 292–302",
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Jean-Sébastien Coron. Resistance against Differential Power Analysis for Elliptic Curve Cryptosystems. CHES ’99, LNCS 1717, pp. 292–302, 1999.",
+      "catalogId": "CL14490",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48059-5_25",
+      "catalogIdentityStatus": "Title matches the Master Catalog row CL14490 and the OpenAlex record on 2026-12-23; the catalog row has no year or authors, so the year 1999 and the author come from OpenAlex. OpenAlex has no abstract."
     }
   ],
   "otherReferences": [
@@ -146,5 +198,6 @@
       }
     ]
   },
-  "enrichmentScope": "Catalog readings on established elliptic-curve construction lineage, domain parameters and secure arithmetic implementation. Bibliography only; no new mathematical algorithms, hardness assessment or attack research. Existing acceptance and policy records retained."
+  "enrichmentScope": "Catalog readings on established elliptic-curve construction lineage, domain parameters and secure arithmetic implementation. Bibliography only; no new mathematical algorithms, hardness assessment or attack research. Existing acceptance and policy records retained.",
+  "researchReadingScope": "2026-12-23: four research papers added to Further reading (Pollard 1978, Pohlig–Hellman 1978, Shoup 1997, Coron 1999): the discrete-log attacks and lower bound behind Panel 4 and a power-analysis attack on the double-and-add of Panel 3. Each DOI, title, year and first author checked against OpenAlex; Crossref was not reachable for these checks."
 }
