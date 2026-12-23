@@ -33,10 +33,37 @@ export function initApp(root: HTMLElement): void {
     ]),
   ]);
 
+  // Exhibit strip: a jump menu to the four panels, numbered 01–04. The number
+  // is aria-hidden so each link is named by its panel title alone.
+  const exhibits: [string, string][] = [
+    ['intro', 'What an elliptic curve is'],
+    ['add', 'Point addition: the chord-and-tangent rule'],
+    ['scalar', 'Scalar multiplication: k · P'],
+    ['hard', 'Why you can’t go backwards (ECDLP)'],
+  ];
+  const strip = el('nav', { class: 'exhibit-strip', 'aria-label': 'Exhibits' }, [
+    el(
+      'ol',
+      { role: 'list' },
+      exhibits.map(([id, title], i) =>
+        el('li', {}, [
+          el('a', { class: 'exhibit-strip-item', href: `#${id}` }, [
+            el('span', { class: 'exhibit-strip-num', 'aria-hidden': 'true' }, [
+              String(i + 1).padStart(2, '0'),
+            ]),
+            ` ${title}`,
+          ]),
+        ]),
+      ),
+    ),
+  ]);
+
   // All of the lab's own content lives in a <main> landmark (WCAG 1.3.1 /
-  // 2.4.1); the scripture <footer> in index.html stays outside it.
+  // 2.4.1); Further reading, Related demos and the scripture <footer> in
+  // index.html follow it, outside it, in the same column.
   const main = el('main', { id: 'main-content', tabindex: '-1' }, [
     head,
+    strip,
     panelIntro(),
     panelAdd(),
     panelScalar(),

@@ -23,4 +23,36 @@ describe('app mounts', () => {
 
     root.remove();
   });
+
+  it('puts an exhibit strip after the hero whose links reach every panel', () => {
+    HTMLCanvasElement.prototype.getContext = () => null as never;
+
+    const root = document.createElement('div');
+    root.id = 'app';
+    document.body.append(root);
+
+    initApp(root);
+
+    const main = root.querySelector('main')!;
+    const strip = main.querySelector('nav.exhibit-strip')!;
+    expect(strip).not.toBeNull();
+    // Hero, then the strip, then the four panels.
+    expect(main.children[0].classList.contains('cl-hero')).toBe(true);
+    expect(main.children[1]).toBe(strip);
+
+    const links = [...strip.querySelectorAll<HTMLAnchorElement>('a.exhibit-strip-item')];
+    expect(links.map((a) => a.getAttribute('href'))).toEqual([
+      '#intro',
+      '#add',
+      '#scalar',
+      '#hard',
+    ]);
+    for (const a of links) {
+      expect(root.querySelector(a.getAttribute('href')!)).not.toBeNull();
+      // The two-digit number is hidden from screen readers.
+      expect(a.querySelector('.exhibit-strip-num')!.getAttribute('aria-hidden')).toBe('true');
+    }
+
+    root.remove();
+  });
 });
